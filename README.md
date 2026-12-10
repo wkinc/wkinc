@@ -92,6 +92,4 @@ More side projects: [Changelog / Side Projects](https://wkinc.github.io/random-t
 - 🎮 1,000+ hours in CS2, which is why AimTrace exists
 - 🎬 I edit videos with DaVinci Resolve
 - 🌏 Based in Malaysia · English, Chinese, Bahasa Malaysia
-- 📫 Open to internships in Data Science and Software Development
-
 ---
