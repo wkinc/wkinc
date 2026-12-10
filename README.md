@@ -93,3 +93,5 @@ More side projects: [Changelog / Side Projects](https://wkinc.github.io/random-t
 - 🎬 I edit videos with DaVinci Resolve
 - 🌏 Based in Malaysia · English, Chinese, Bahasa Malaysia
 ---
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,100:4F6DF5&height=200&section=footer&text=Thanks%20for%20visiting!&fontSize=36&fontColor=ffffff&fontAlignY=62&desc=Let%27s%20build%20something%20together&descSize=16&descAlignY=80" />
