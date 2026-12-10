@@ -1,6 +1,20 @@
-# Hi, I'm Weng Kin 👋 (Calvin)
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:4F6DF5,100:06B6D4&height=200&section=header&text=Weng%20Kin%20(Calvin)&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Data%20Science%20%C2%B7%20AI%20%C2%B7%20Automation&descSize=18&descAlignY=58" />
 
-<img src="https://readme-typing-svg.demolab.com/?lines=Computer+Science+Student;Data+Science+Major;Python+%C2%B7+SQL+%C2%B7+AI+Integration;Data+Analytics+%C2%B7+Automation&font=Fira%20Code&center=true&width=550&height=45&color=61DAFB&vCenter=true&size=20" />
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=06B6D4&center=true&vCenter=true&width=600&height=45&lines=Computer+Science+Student;Data+Science+Major;Python+%C2%B7+SQL+%C2%B7+AI+Integration;Data+Analytics+%C2%B7+Automation" alt="Typing animation" />
+
+<br/>
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-4F6DF5?style=for-the-badge&logo=googlechrome&logoColor=white)](https://wkinc.github.io/portfolio/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/chua-weng-kin-672b73333/)
+[![Email](https://img.shields.io/badge/Email-06B6D4?style=for-the-badge&logo=gmail&logoColor=white)](mailto:wkinchua05@gmail.com)
+
+</div>
+
+---
+
+### 👋 About Me
 
 - 🎓 Bachelor of Computer Science (Data Science), expected 2027
 - 🏆 Top 10, The Access Group Hackathon 2026
@@ -9,73 +23,78 @@
 
 ---
 
-### 🛠️ Languages
+### 🛠️ Tech Stack
 
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=c-sharp&logoColor=white)
-![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
-![SAS](https://img.shields.io/badge/SAS-1B7BB0?style=for-the-badge&logo=sas&logoColor=white)
+**Languages**
 
-### 📊 Data Science & Analytics
+<img src="https://skillicons.dev/icons?i=python,mysql,js,html,css,java,cpp,cs,r" alt="Languages" />
 
-![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
-![Polars](https://img.shields.io/badge/polars-CD792C?style=for-the-badge&logo=polars&logoColor=white)
-![Plotly](https://img.shields.io/badge/plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
-![Cloudera](https://img.shields.io/badge/Cloudera-F96702?style=for-the-badge&logo=cloudera&logoColor=white)
-![Hadoop](https://img.shields.io/badge/hadoop-66CCFF?style=for-the-badge&logo=apachehadoop&logoColor=black)
-![Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
+**Data & Analytics**
 
-### 🤖 AI & Automation
+<img src="https://skillicons.dev/icons?i=pandas,numpy" alt="Data tools" />
+<br/>
+<img src="https://img.shields.io/badge/Polars-CD792C?style=flat-square&logo=polars&logoColor=white" />
+<img src="https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white" />
+<img src="https://img.shields.io/badge/Cloudera-F96702?style=flat-square&logo=cloudera&logoColor=white" />
+<img src="https://img.shields.io/badge/Hadoop-66CCFF?style=flat-square&logo=apachehadoop&logoColor=black" />
+<img src="https://img.shields.io/badge/SAS-1B7BB0?style=flat-square&logo=sas&logoColor=white" />
+<img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoft-excel&logoColor=white" />
 
-![Claude API](https://img.shields.io/badge/Claude%20API-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
+**AI & Automation**
 
-### 🧰 Tools & Technologies
+<img src="https://img.shields.io/badge/Claude_API-D97757?style=flat-square&logo=anthropic&logoColor=white" />
+<img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" />
+<img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" />
 
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-0078D4?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-![Streamlit](https://img.shields.io/badge/streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-![Vim](https://img.shields.io/badge/VIM-%2311AB00.svg?style=for-the-badge&logo=vim&logoColor=white)
-![DaVinci Resolve](https://img.shields.io/badge/DaVinci%20Resolve-233A51?style=for-the-badge&logo=davinciresolve&logoColor=white)
-![Blender](https://img.shields.io/badge/blender-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=white)
+**Tools**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,docker,vim,blender" alt="Tools" />
+<br/>
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" />
+<img src="https://img.shields.io/badge/DaVinci_Resolve-233A51?style=flat-square&logo=davinciresolve&logoColor=white" />
 
 ---
 
 ### 🚀 Featured Projects
 
-**[AimTrace — CS2 Demo Analysis & AI-Assisted Review](https://github.com/wkinc/aimtrace-cs2)**
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🎯 <a href="https://github.com/wkinc/aimtrace-cs2">AimTrace</a></h4>
+      <p>CS2 demo analysis tool. Extracts gameplay data, analyses aim behaviour, and builds reports with a Streamlit dashboard. Uses Ollama and n8n for AI-assisted review.</p>
+      <sub><code>Python</code> · <code>Polars</code> · <code>Streamlit</code> · <code>Ollama</code> · <code>n8n</code></sub>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🍽️ <a href="https://github.com/wkinc/restaurant-project---Rebuild">Restaurant Management System</a></h4>
+      <p>🏆 Top 10, The Access Group Hackathon 2026. Inventory web app that uses the Claude API to help with restocking decisions. <a href="https://wkinc.github.io/restaurant-project---Rebuild/">Live demo</a></p>
+      <sub><code>Python</code> · <code>JavaScript</code> · <code>Claude API</code> · <code>Cloudflare Workers</code></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>📹 <a href="https://github.com/wkinc/Motion_Detector">Motion Detector</a></h4>
+      <p>A Python experiment in basic computer vision and motion detection.</p>
+      <sub><code>Python</code></sub>
+    </td>
+    <td width="50%" valign="top">
+      <h4>📚 <a href="https://wkinc.github.io/learncode">Learn How to Code</a></h4>
+      <p>A beginner-friendly website that teaches people how to code.</p>
+      <sub><code>HTML</code> · <code>CSS</code> · <code>JavaScript</code></sub>
+    </td>
+  </tr>
+</table>
 
-Python-based Counter-Strike 2 demo analysis tool that extracts gameplay data and analyses player aim behaviour. Includes automated reports, a Streamlit dashboard, and AI-assisted review using Ollama and n8n.
-
-**[Restaurant Management System with AI Integration](https://github.com/wkinc/restaurant-project---Rebuild)**
-
-🏆 Top 10, The Access Group Hackathon 2026. An inventory management web application with Claude API integration to support stock replenishment decisions.
-
-**[Motion Detector](https://github.com/wkinc/Motion_Detector)**
-
-Python-based motion detection experiment.
-
-**[Learn How to Code](https://wkinc.github.io/learncode)**
-
-A beginner-friendly website that teaches people how to code.
-
-**[Changelog / Side Projects](https://wkinc.github.io/random-thing/)**
-
-A place where I share personal experiments and side projects.
+More side projects: [Changelog / Side Projects](https://wkinc.github.io/random-thing/)
 
 ---
 
-### 📫 Connect With Me
+### 📈 GitHub Stats
 
-- 🌐 [Portfolio Website](https://wkinc.github.io/portfolio/)
-- 💼 [LinkedIn](https://www.linkedin.com/in/chua-weng-kin-672b73333/)
-- 💻 [GitHub](https://github.com/wkinc)
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=wkinc&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f131b" alt="GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=wkinc&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f131b" alt="Top languages" />
+
+</div>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:4F6DF5,100:06B6D4&height=100&section=footer" />
