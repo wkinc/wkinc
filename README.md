@@ -12,9 +12,6 @@
 
 </div>
 
----
----
-
 ### 👋 About Me
 
 - 🎓 Bachelor of Computer Science (Data Science), expected 2027
